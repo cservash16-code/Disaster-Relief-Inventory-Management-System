@@ -63,3 +63,17 @@ Developed as an academic project.
 ## License
 
 This project is available for educational and learning purposes.
+
+## Project Screenshots
+
+### Main Menu
+![Main Menu](screenshots/main-menu.jpeg)
+
+### Inventory Management
+![Inventory Management](screenshots/inventory.jpeg)
+
+### Resource Distribution
+![Resource Distribution](screenshots/distribution.jpeg)
+
+### Low Stock Report
+![Low Stock Report](screenshots/low-stock.jpeg)
